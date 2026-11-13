@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#040d21" />
+  <title>Concurso Saneago - Técnico em Segurança do Trabalho | Portal Concursos</title>
+
+  <!-- Fontes & Ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#040d21',
+              panel: '#0a1630',
+              blue: '#2563eb',
+              cyan: '#06b6d4',
+              gold: '#fbbf24',
+              emerald: '#10b981'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-brand-navy text-slate-200 font-sans antialiased overflow-x-hidden">
+
+  <!-- Fundo Decorativo (grid + brilhos) -->
+  <div class="bg-scene" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb--blue"></div>
+    <div class="bg-orb bg-orb--cyan"></div>
+  </div>
+
+  <!-- Top Announcement Bar -->
+  <div class="relative z-50 announcement-bar text-white text-[11px] sm:text-sm py-2 px-4 text-center font-semibold tracking-wide">
+    <i class="fa-solid fa-bullhorn mr-2 text-brand-gold"></i>
+    <span>ESTUDOS INTERNOS EM ANDAMENTO • PREPARAÇÃO PRÉ-EDITAL SANEAGO (TST 2026)</span>
+  </div>
+
+  <!-- Header Fixo (Glass) -->
+  <header id="siteHeader" class="sticky top-0 z-40 glass border-b border-white/10 py-3 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-2.5 shrink-0" aria-label="Portal Concursos">
+        <div class="logo-mark w-9 h-9 rounded-xl flex items-center justify-center text-white font-display font-extrabold text-base">P</div>
+        <div class="leading-none">
+          <span class="block font-display font-extrabold text-white tracking-wider text-sm sm:text-base">PORTAL</span>
+          <span class="block text-[9px] sm:text-[10px] text-cyan-400 font-bold tracking-[0.25em]">CONCURSOS</span>
+        </div>
+      </a>
+
+      <button onclick="openCheckoutModal()" class="btn-primary text-white font-bold px-4 py-2 sm:px-6 sm:py-2.5 rounded-full text-xs sm:text-sm flex items-center gap-2">
+        <span>Garantir Minha Vaga</span>
+        <i class="fa-solid fa-arrow-right text-[11px]"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- Hero -->
+    <section class="relative pt-10 pb-16 md:pt-20 md:pb-24">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+        <div class="reveal-up inline-flex items-center gap-2.5 glass-soft border border-cyan-400/25 text-cyan-200 pl-3 pr-4 py-1.5 rounded-full text-[11px] sm:text-sm font-semibold mb-7">
+          <span class="led-pulse" aria-hidden="true"></span>
+          <span>Preparatório Oficial • Técnico em Segurança do Trabalho</span>
+        </div>
+
+        <h1 class="reveal-up font-display text-[2rem] leading-[1.12] sm:text-5xl lg:text-[4rem] font-extrabold text-white tracking-tight mb-6">
+          Estabilidade de <span class="text-gradient whitespace-nowrap">R$ 6.298,74/mês</span> na Saneago: Chegue Na Frente do Edital!
+        </h1>
+
+        <p class="reveal-up text-base sm:text-xl text-slate-300/90 max-w-3xl mx-auto mb-10 leading-relaxed">
+          Descubra como dominar as questões da banca e conquistar sua vaga efetiva com o método definitivo pré-edital focado em Segurança do Trabalho.
+        </p>
+
+        <div class="reveal-up flex flex-col items-center gap-4">
+          <button onclick="openCheckoutModal()" class="btn-primary btn-shine w-full sm:w-auto text-white text-base sm:text-lg font-display font-extrabold px-8 sm:px-10 py-4 rounded-full">
+            QUERO MINHA VAGA NA SANEAGO <i class="fa-solid fa-bolt ml-2 text-brand-gold"></i>
+          </button>
+          <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-slate-400">
+            <span><i class="fa-solid fa-shield-halved text-emerald-400 mr-1.5"></i>Garantia de 7 dias</span>
+            <span><i class="fa-solid fa-bolt text-cyan-400 mr-1.5"></i>Acesso imediato</span>
+            <span><i class="fa-solid fa-rotate text-blue-400 mr-1.5"></i>Atualização pós-edital</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculadora Salarial - Dashboard de Benefícios -->
+    <section class="relative py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <span class="section-kicker">Dashboard de Benefícios</span>
+          <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-white mt-3 mb-4">Calculadora de Remuneração Real (TST Saneago)</h2>
+          <p class="text-slate-400 text-sm sm:text-base">Veja quanto você realmente vai receber todo mês além do vencimento base:</p>
+        </div>
+
+        <div class="reveal-up glass-card rounded-3xl p-5 sm:p-8 lg:p-10">
+          <!-- Cabeçalho do painel -->
+          <div class="flex items-center justify-between mb-6">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-xl bg-blue-500/15 border border-blue-400/20 text-blue-300 flex items-center justify-center"><i class="fa-solid fa-chart-pie text-sm"></i></span>
+              <div class="text-left">
+                <p class="text-sm font-bold text-white leading-tight">Composição Mensal</p>
+                <p class="text-[11px] text-slate-400">Base: edital + ACT vigente</p>
+              </div>
+            </div>
+            <span class="hidden sm:inline-flex items-center gap-2 text-[11px] font-semibold text-emerald-300 bg-emerald-500/10 border border-emerald-400/20 px-3 py-1 rounded-full">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Valores estimados
+            </span>
+          </div>
+
+          <!-- Métricas -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="metric-card">
+              <div class="flex items-center justify-between mb-4">
+                <span class="metric-icon bg-blue-500/15 text-blue-300 border-blue-400/25"><i class="fa-solid fa-wallet"></i></span>
+                <span class="text-[10px] font-bold text-slate-500 tracking-widest">56%</span>
+              </div>
+              <p class="text-xs text-slate-400 font-medium mb-1">Salário Base Edital (40h)</p>
+              <p class="font-display text-xl sm:text-2xl font-extrabold text-white">R$ 4.443,57</p>
+              <div class="metric-bar"><span style="width:56%" class="bg-gradient-to-r from-blue-600 to-blue-400"></span></div>
+            </div>
+
+            <div class="metric-card">
+              <div class="flex items-center justify-between mb-4">
+                <span class="metric-icon bg-cyan-500/15 text-cyan-300 border-cyan-400/25"><i class="fa-solid fa-utensils"></i></span>
+                <span class="text-[10px] font-bold text-slate-500 tracking-widest">23%</span>
+              </div>
+              <p class="text-xs text-slate-400 font-medium mb-1">Vale Alimentação (ACT STIUEG)</p>
+              <p class="font-display text-xl sm:text-2xl font-extrabold text-white">R$ 1.855,17</p>
+              <div class="metric-bar"><span style="width:23%" class="bg-gradient-to-r from-cyan-600 to-cyan-400"></span></div>
+            </div>
+
+            <div class="metric-card">
+              <div class="flex items-center justify-between mb-4">
+                <span class="metric-icon bg-emerald-500/15 text-emerald-300 border-emerald-400/25"><i class="fa-solid fa-chart-line"></i></span>
+                <span class="text-[10px] font-bold text-slate-500 tracking-widest">21%</span>
+              </div>
+              <p class="text-xs text-slate-400 font-medium mb-1">Participação nos Lucros (PLR Média/mês)</p>
+              <p class="font-display text-xl sm:text-2xl font-extrabold text-emerald-400">+ R$ 1.666,66</p>
+              <div class="metric-bar"><span style="width:21%" class="bg-gradient-to-r from-emerald-600 to-emerald-400"></span></div>
+            </div>
+          </div>
+
+          <!-- Divisor Neon -->
+          <div class="neon-divider my-8"></div>
+
+          <!-- Total + Benefícios -->
+          <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 items-center">
+            <div class="lg:col-span-3 text-center lg:text-left">
+              <p class="text-xs sm:text-sm font-semibold text-slate-400 uppercase tracking-[0.2em] mb-2">Total Estimado Mensal</p>
+              <p class="total-number font-display font-extrabold leading-none" id="totalSalaryDisplay">R$ 7.965,40</p>
+              <p class="mt-3 text-xs text-slate-500">Valores de referência. Confirme sempre no edital oficial.</p>
+            </div>
+
+            <div class="lg:col-span-2 rounded-2xl p-5 sm:p-6 bg-gradient-to-br from-blue-600/15 to-cyan-500/5 border border-blue-400/20">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="w-10 h-10 rounded-xl bg-brand-gold/15 border border-amber-300/25 text-brand-gold flex items-center justify-center"><i class="fa-solid fa-award"></i></span>
+                <h3 class="font-display text-base sm:text-lg font-bold text-white">Estabilidade + Benefícios de Estatal</h3>
+              </div>
+              <p class="text-xs sm:text-[13px] text-slate-300 leading-relaxed">
+                Além do vencimento garantido em CLT estatal, o ACT da Saneago garante plano de saúde coparticipativo, auxílio-creche, licença prêmio e plano de carreira estruturado.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Módulos de Estudo do Preparatório -->
+    <section class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <span class="section-kicker">Grade Curricular</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-3 mb-4">O Que Você Vai Dominar No Preparatório</h2>
+        <p class="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto">Conteúdo 100% atualizado e construído com foco nas exigências do edital:</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+        <article class="reveal-up module-card" data-num="01">
+          <div class="relative z-10">
+            <div class="module-icon text-blue-300 bg-blue-500/15 border-blue-400/25"><i class="fa-solid fa-helmet-safety"></i></div>
+            <span class="text-[11px] font-bold tracking-[0.2em] text-cyan-400">MÓDULO 01</span>
+            <h3 class="font-display text-xl font-bold text-white mt-1 mb-3">Normas Regulamentadoras (NRs)</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">Foco absoluto em NR-33 (Espaços Confinados), NR-35 (Altura), NR-01 (GRO/PGR), NR-04 (SESMT) e NR-05 (CIPA).</p>
+          </div>
+        </article>
+
+        <article class="reveal-up module-card" data-num="02" style="--d:.08s">
+          <div class="relative z-10">
+            <div class="module-icon text-cyan-300 bg-cyan-500/15 border-cyan-400/25"><i class="fa-solid fa-book-open"></i></div>
+            <span class="text-[11px] font-bold tracking-[0.2em] text-cyan-400">MÓDULO 02</span>
+            <h3 class="font-display text-xl font-bold text-white mt-1 mb-3">Língua Portuguesa para Concursos</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">Mapeamento completo do estilo de cobrança de coesão, sintaxe, regência e interpretação de texto.</p>
+          </div>
+        </article>
+
+        <article class="reveal-up module-card" data-num="03" style="--d:.16s">
+          <div class="relative z-10">
+            <div class="module-icon text-emerald-300 bg-emerald-500/15 border-emerald-400/25"><i class="fa-solid fa-droplet"></i></div>
+            <span class="text-[11px] font-bold tracking-[0.2em] text-cyan-400">MÓDULO 03</span>
+            <h3 class="font-display text-xl font-bold text-white mt-1 mb-3">Marco Legal do Saneamento</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">Legislação Específica (Lei 14.026/2020), higiene ocupacional e prevenção em sistemas de água e esgoto.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção de Oferta Principal - VIP Pricing Table -->
+    <section id="checkout" class="relative py-16 sm:py-24">
+      <div class="max-w-xl mx-auto px-4 sm:px-6">
+
+        <div class="reveal-up vip-card rounded-[1.75rem] relative">
+          <span class="offer-tag">
+            <i class="fa-solid fa-fire-flame-curved mr-1.5"></i>OFERTA LIMITADA
+          </span>
+
+          <div class="relative rounded-[1.65rem] bg-[#071433]/95 p-6 pt-10 sm:p-10 sm:pt-12 text-center overflow-hidden">
+            <div class="vip-glow" aria-hidden="true"></div>
+
+            <span class="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.2em] text-brand-gold mb-3">
+              <i class="fa-solid fa-crown"></i> PLANO VIP PRÉ-EDITAL
+            </span>
+            <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-white mb-2">Curso Preparatório Completo Saneago (TST)</h3>
+            <p class="text-slate-400 text-sm mb-6">Acesso ilimitado por 12 meses com garantia de atualização pós-edital sem custo adicional!</p>
+
+            <ul class="text-left space-y-3 mb-8 max-w-sm mx-auto">
+              <li class="flex items-start gap-3 text-sm text-slate-200"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i>3 módulos completos focados no edital TST</li>
+              <li class="flex items-start gap-3 text-sm text-slate-200"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i>Acesso ilimitado por 12 meses</li>
+              <li class="flex items-start gap-3 text-sm text-slate-200"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i>Atualização pós-edital sem custo adicional</li>
+              <li class="flex items-start gap-3 text-sm text-slate-200"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i>Garantia incondicional de 7 dias</li>
+            </ul>
+
+            <div class="price-box rounded-2xl py-6 px-4 mb-6">
+              <span class="text-slate-400 text-sm block">Por apenas</span>
+              <div class="font-display font-extrabold text-white my-2 leading-none">
+                <span class="text-xl sm:text-2xl align-top mr-1">12x de</span>
+                <span class="price-number">R$ 46,39</span>
+              </div>
+              <span class="text-xs sm:text-sm text-emerald-300 font-semibold">ou R$ 497,00 à vista</span>
+            </div>
+
+            <button onclick="openCheckoutModal()" class="btn-cta btn-shine w-full text-slate-950 font-display font-extrabold text-base sm:text-lg py-4 rounded-full mb-4">
+              SIM! QUERO GARANTIR MINHA VAGA AGORA <i class="fa-solid fa-arrow-right ml-2"></i>
+            </button>
+
+            <p class="text-xs text-slate-400 flex items-center justify-center gap-2">
+              <i class="fa-solid fa-shield-halved text-emerald-400"></i>
+              Garantia incondicional de 7 dias com reembolso integral
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="relative z-10 bg-[#040e2b] border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
+
+        <!-- Coluna 1: Marca e App -->
+        <div>
+          <a href="#" class="flex items-center gap-2.5 mb-6" aria-label="Portal Concursos">
+            <div class="w-9 h-9 rounded-xl flex items-center justify-center text-white font-display font-extrabold text-base bg-gradient-to-br from-blue-600 to-cyan-500 shadow-lg shadow-cyan-500/30">P</div>
+            <div class="leading-none">
+              <span class="block font-display font-extrabold text-white tracking-wider text-base">PORTAL</span>
+              <span class="block text-[10px] text-cyan-400 font-bold tracking-[0.25em]">CONCURSOS</span>
+            </div>
+          </a>
+
+          <h4 class="flex items-center gap-2 text-sm font-bold text-white mb-4">
+            <i class="fa-solid fa-mobile-screen-button text-cyan-400"></i>
+            Baixe o aplicativo
+          </h4>
+
+          <div class="flex flex-col gap-3 max-w-[220px]">
+            <a href="#" class="group flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2.5 transition-all duration-300 hover:border-cyan-400/50 hover:bg-white/[0.06] hover:-translate-y-0.5">
+              <i class="fa-brands fa-apple text-2xl text-white w-6 text-center"></i>
+              <span class="leading-tight">
+                <span class="block text-[10px] text-slate-400">Disponível na</span>
+                <span class="block text-sm font-bold text-white group-hover:text-cyan-300 transition-colors">App Store</span>
+              </span>
+            </a>
+            <a href="#" class="group flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2.5 transition-all duration-300 hover:border-cyan-400/50 hover:bg-white/[0.06] hover:-translate-y-0.5">
+              <i class="fa-brands fa-google-play text-xl text-white w-6 text-center"></i>
+              <span class="leading-tight">
+                <span class="block text-[10px] text-slate-400">Disponível no</span>
+                <span class="block text-sm font-bold text-white group-hover:text-cyan-300 transition-colors">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Coluna 2: Institucional -->
+        <nav aria-label="Institucional">
+          <h4 class="flex items-center gap-2 text-sm font-bold text-white uppercase tracking-wider mb-5">
+            <i class="fa-solid fa-building-columns text-cyan-400"></i>
+            Institucional
+          </h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-regular fa-newspaper w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Notícias</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-laptop w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Cursos on-line</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-chalkboard-user w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Presencial</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-list-check w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Questões</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-crown w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Assinaturas</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-pen-nib w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Redatop</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-tower-broadcast w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Eventos e lives</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-graduation-cap w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Portal ENEM</a></li>
+          </ul>
+        </nav>
+
+        <!-- Coluna 3: Links úteis -->
+        <nav aria-label="Links úteis">
+          <h4 class="flex items-center gap-2 text-sm font-bold text-white uppercase tracking-wider mb-5">
+            <i class="fa-solid fa-link text-cyan-400"></i>
+            Links úteis
+          </h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-store w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Loja do Portal</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-location-dot w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Unidades</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-shield-halved w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Segurança</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-ban w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Denuncie a pirataria</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-star w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Embaixadores</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-briefcase w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Trabalhe conosco</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-headset w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Suporte</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-circle-question w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Por que escolher o Portal</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-comments w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Perguntas Frequentes</a></li>
+            <li><a href="#" class="group inline-flex items-center gap-2.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-envelope w-4 text-center text-slate-500 group-hover:text-cyan-400 transition-colors"></i>Fale conosco</a></li>
+          </ul>
+        </nav>
+
+        <!-- Coluna 4: Empresa e Contato -->
+        <div>
+          <h4 class="flex items-center gap-2 text-sm font-bold text-white uppercase tracking-wider mb-5">
+            <i class="fa-solid fa-address-card text-cyan-400"></i>
+            Contato
+          </h4>
+          <ul class="space-y-4 text-sm text-slate-400">
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-building w-4 text-center text-cyan-400 mt-1"></i>
+              <span>
+                <span class="block font-semibold text-slate-200">Portal Cursos Online Ltda</span>
+                <span class="block text-xs">CNPJ 46.402.627/0001-70</span>
+              </span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-map-location-dot w-4 text-center text-cyan-400 mt-1"></i>
+              <span class="leading-relaxed">Al. Rio Negro, 1030, Cond. Stadium Escrit. 206 - Alphaville, Barueri/SP - CEP 06454-000</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-phone w-4 text-center text-cyan-400 mt-1"></i>
+              <a href="tel:+557931423389" class="hover:text-cyan-300 transition-colors">Tel: (79) 3142-3389</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Base: Legal e Copyright -->
+    <div class="border-t border-white/5 bg-black/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-4">
+        <nav aria-label="Links legais" class="flex flex-wrap justify-center lg:justify-start gap-x-5 gap-y-2 text-xs">
+          <a href="#" class="text-slate-400 hover:text-cyan-300 transition-colors">Política de privacidade</a>
+          <a href="#" class="text-slate-400 hover:text-cyan-300 transition-colors">Termos de uso</a>
+          <a href="#" class="text-slate-400 hover:text-cyan-300 transition-colors">Exclusão de conta</a>
+          <a href="#" class="text-slate-400 hover:text-cyan-300 transition-colors">Central de Transparência</a>
+          <a href="#" class="inline-flex items-center gap-1.5 text-slate-400 hover:text-cyan-300 transition-colors"><i class="fa-solid fa-cookie-bite"></i>Gerenciar cookies</a>
+        </nav>
+
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3 text-center lg:text-left">
+          <p class="text-[11px] sm:text-xs text-slate-500 flex items-start justify-center lg:justify-start gap-2">
+            <i class="fa-solid fa-circle-info text-slate-500 mt-0.5"></i>
+            <span>O Portal Concursos é uma empresa privada de educação e não possui vínculo com nenhum órgão governamental.</span>
+          </p>
+          <p class="text-[11px] sm:text-xs text-slate-500 shrink-0">Copyright © 2026 Portal Concursos. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Checkout (Cartão / Boleto + Order Bump) -->
+  <div id="checkoutModal" class="modal-overlay fixed inset-0 z-50 hidden bg-[#020817]/80 flex items-start sm:items-center justify-center p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-panel glass-modal rounded-3xl max-w-xl w-full p-6 sm:p-8 relative shadow-2xl shadow-blue-500/20 my-4 sm:my-8">
+      <button type="button" onclick="closeCheckoutModal()" class="modal-close" aria-label="Fechar">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="flex items-center gap-3 mb-2 pr-10">
+        <span class="w-10 h-10 rounded-xl bg-blue-500/15 border border-blue-400/25 text-blue-300 flex items-center justify-center shrink-0"><i class="fa-solid fa-lock"></i></span>
+        <h3 id="checkoutTitle" class="font-display text-xl font-extrabold text-white">Finalizar Inscrição</h3>
+      </div>
+      <p class="text-xs text-slate-400 mb-6">Preencha seus dados para liberar o acesso imediato à plataforma.</p>
+
+      <form id="checkoutForm" onsubmit="handleCheckoutSubmit(event)" class="space-y-4">
+        <div>
+          <label for="checkoutName" class="block text-xs font-semibold text-slate-300 mb-1.5">Nome Completo</label>
+          <div class="input-wrap">
+            <i class="fa-regular fa-user"></i>
+            <input id="checkoutName" type="text" required autocomplete="name" placeholder="Seu nome" class="input-neon">
+          </div>
+        </div>
+        <div>
+          <label for="checkoutEmail" class="block text-xs font-semibold text-slate-300 mb-1.5">E-mail Principal</label>
+          <div class="input-wrap">
+            <i class="fa-regular fa-envelope"></i>
+            <input id="checkoutEmail" type="email" required autocomplete="email" placeholder="seuemail@exemplo.com" class="input-neon">
+          </div>
+        </div>
+
+        <!-- Seleção de Método de Pagamento -->
+        <div class="pt-1">
+          <span class="block text-xs font-semibold text-slate-300 mb-2">Forma de Pagamento</span>
+          <div class="grid grid-cols-3 gap-2 sm:gap-3" role="group" aria-label="Forma de pagamento">
+            <button type="button" id="btnMethodCard" onclick="switchPaymentMethod('card')" class="pay-tab is-active" aria-pressed="true">
+              <i class="fa-solid fa-credit-card"></i>
+              <span class="sm:hidden">Cartão</span><span class="hidden sm:inline">Cartão de Crédito</span>
+            </button>
+            <button type="button" id="btnMethodPix" onclick="switchPaymentMethod('pix')" class="pay-tab" aria-pressed="false">
+              <i class="fa-brands fa-pix"></i>
+              <span>PIX</span>
+            </button>
+            <button type="button" id="btnMethodBoleto" onclick="switchPaymentMethod('boleto')" class="pay-tab" aria-pressed="false">
+              <i class="fa-solid fa-barcode"></i>
+              <span class="sm:hidden">Boleto</span><span class="hidden sm:inline">Boleto Bancário</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Campos do Cartão de Crédito -->
+        <div id="cardFields" class="space-y-3">
+          <div>
+            <label for="cardNumber" class="block text-[11px] font-semibold text-slate-400 mb-1.5">Número do Cartão</label>
+            <div class="input-wrap">
+              <i class="fa-regular fa-credit-card"></i>
+              <input id="cardNumber" type="text" inputmode="numeric" autocomplete="cc-number" maxlength="19" placeholder="0000 0000 0000 0000" class="input-neon" data-card-required>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="cardExpiry" class="block text-[11px] font-semibold text-slate-400 mb-1.5">Validade (MM/AA)</label>
+              <div class="input-wrap">
+                <i class="fa-regular fa-calendar"></i>
+                <input id="cardExpiry" type="text" inputmode="numeric" autocomplete="cc-exp" maxlength="5" placeholder="MM/AA" class="input-neon" data-card-required>
+              </div>
+            </div>
+            <div>
+              <label for="cardCvv" class="block text-[11px] font-semibold text-slate-400 mb-1.5">CVV</label>
+              <div class="input-wrap">
+                <i class="fa-solid fa-key"></i>
+                <input id="cardCvv" type="text" inputmode="numeric" autocomplete="cc-csc" maxlength="4" placeholder="123" class="input-neon" data-card-required>
+              </div>
+            </div>
+          </div>
+          <div>
+            <label for="installmentsSelect" class="block text-[11px] font-semibold text-slate-400 mb-1.5">Parcelamento</label>
+            <div class="input-wrap">
+              <i class="fa-solid fa-layer-group"></i>
+              <select id="installmentsSelect" class="input-neon appearance-none pr-10 cursor-pointer">
+                <option value="1">1x de R$ 497,00 (à vista)</option>
+              </select>
+              <span class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-xs text-slate-500"><i class="fa-solid fa-chevron-down"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Informações do PIX (oculto inicialmente) -->
+        <div id="pixFields" class="hidden rounded-2xl border border-emerald-400/25 bg-emerald-500/5 p-4 text-center">
+          <i class="fa-brands fa-pix text-3xl text-emerald-400 mb-2"></i>
+          <p class="text-xs text-slate-300 leading-relaxed">O QR Code e o código <strong class="text-white">PIX Copia e Cola</strong> serão gerados após a confirmação. Pague pelo app do seu banco em poucos segundos.</p>
+          <span class="mt-2 inline-flex items-center gap-1.5 text-[11px] font-semibold text-emerald-300">
+            <i class="fa-solid fa-bolt"></i> Aprovação imediata e acesso liberado na hora.
+          </span>
+        </div>
+
+        <!-- Informações do Boleto (oculto inicialmente) -->
+        <div id="boletoFields" class="hidden rounded-2xl border border-amber-300/25 bg-amber-400/5 p-4 text-center">
+          <i class="fa-solid fa-file-invoice text-3xl text-brand-gold mb-2"></i>
+          <p class="text-xs text-slate-300 leading-relaxed">O boleto bancário será gerado após a confirmação. O prazo de compensação é de até <strong class="text-white">3 dias úteis</strong>.</p>
+          <span class="mt-2 inline-flex items-center gap-1.5 text-[11px] font-semibold text-brand-gold">
+            <i class="fa-solid fa-triangle-exclamation"></i> Acesso liberado somente após a compensação do pagamento.
+          </span>
+        </div>
+
+        <!-- Order Bump -->
+        <label id="upsellCard" for="upsellCheckbox" class="order-bump block cursor-pointer rounded-2xl p-4 mt-2">
+          <span class="bump-flag">OFERTA ÚNICA</span>
+          <span class="flex items-start gap-3">
+            <input type="checkbox" id="upsellCheckbox" onchange="toggleUpsell()" class="bump-check mt-0.5 shrink-0">
+            <span class="text-left">
+              <span class="text-sm font-bold text-white block">Adicionar Cronograma Tático de Estudos Diário</span>
+              <span class="text-[11px] sm:text-xs text-slate-300 block mt-0.5">Planejamento organizado por dias da semana focado no edital TST Saneago.</span>
+              <span class="inline-block mt-2 text-xs font-extrabold text-brand-gold bg-amber-400/10 border border-amber-300/25 px-2.5 py-0.5 rounded-full">+ R$ 49,90 no pagamento</span>
+            </span>
+          </span>
+        </label>
+
+        <div class="border-t border-white/10 pt-4 flex justify-between items-center">
+          <span class="text-sm font-semibold text-slate-300">Total a pagar:</span>
+          <span id="modalTotalDisplay" class="font-display text-2xl font-extrabold text-emerald-400">R$ 497,00</span>
+        </div>
+
+        <button type="submit" id="submitButton" class="btn-cta w-full text-slate-950 font-display font-extrabold py-4 rounded-full text-sm sm:text-base flex items-center justify-center gap-2">
+          <i class="fa-solid fa-lock"></i> FINALIZAR PAGAMENTO COM CARTÃO
+        </button>
+
+        <p class="text-[11px] text-slate-500 flex items-center justify-center gap-2">
+          <i class="fa-solid fa-shield-halved text-emerald-400"></i> Pagamento 100% seguro • Garantia de 7 dias
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Downsell (Pack Essencial - exibido ao recusar o Order Bump) -->
+  <div id="downsellModal" class="modal-overlay fixed inset-0 z-50 hidden bg-[#020817]/85 flex items-center justify-center p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="downsellTitle">
+    <div class="modal-panel glass-modal glass-modal--emerald rounded-3xl max-w-md w-full p-6 sm:p-8 text-center relative shadow-2xl shadow-emerald-500/20 my-auto">
+      <button type="button" onclick="dismissDownsell()" class="modal-close" aria-label="Voltar ao checkout">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="gift-icon w-16 h-16 rounded-2xl flex items-center justify-center text-2xl mx-auto mb-5">
+        <i class="fa-solid fa-gift"></i>
+      </div>
+
+      <h3 id="downsellTitle" class="font-display text-xl sm:text-2xl font-extrabold text-white mb-3">ESPERA! LEVE O PACK ESSENCIAL JUNTO!</h3>
+      <p class="text-sm text-slate-300 mb-6 leading-relaxed">
+        Você não adicionou o cronograma, mas pode turbinar sua preparação com o <strong class="text-white">Pack Essencial: Banco de Questões + Caderno das NRs</strong> por um valor simbólico.
+      </p>
+
+      <div class="rounded-2xl bg-emerald-500/10 border border-emerald-400/25 py-4 mb-6">
+        <span class="text-xs text-emerald-300 font-semibold tracking-widest block mb-1">APENAS</span>
+        <span class="font-display text-4xl font-extrabold text-emerald-400">R$ 29,90</span>
+      </div>
+
+      <button type="button" onclick="acceptDownsell()" class="btn-cta w-full text-slate-950 font-display font-extrabold py-4 rounded-full text-sm sm:text-base mb-3">
+        SIM, QUERO O PACK ESSENCIAL POR R$ 29,90
+      </button>
+
+      <button type="button" onclick="closeDownsellModal()" class="text-xs text-slate-500 underline underline-offset-4 hover:text-slate-300 transition-colors">
+        Não, obrigado. Finalizar só com o curso
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
