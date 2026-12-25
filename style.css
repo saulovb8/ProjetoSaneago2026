@@ -88,8 +88,12 @@ body {
   -webkit-backdrop-filter: blur(14px) saturate(140%);
 }
 
+/* Degradê branco → azul (logo fica no lado branco) */
+.brand-gradient {
+  background: linear-gradient(90deg, #ffffff 0%, #ffffff 22%, #dbeafe 38%, #2563eb 70%, #1e3a8a 100%);
+}
+
 #siteHeader.is-scrolled {
-  background: rgba(4, 13, 33, 0.85);
   box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
 }
 
